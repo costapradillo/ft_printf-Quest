@@ -33,4 +33,4 @@ Single choice, multi-select, fill-in code, spot the buggy line, order code piece
 ## Extras
 ES/EN, chiptune music, sound effects, progress saved in the browser (and in your account when opened from claude.ai).
 
-Made by coscosgram.
+Made by **David Costa Pradillo** ([@coscosgram](https://github.com/coscosgram)) · [LinkedIn](https://www.linkedin.com/in/david-costa-pradillo-8a580965)
