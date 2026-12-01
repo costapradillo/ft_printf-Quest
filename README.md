@@ -14,7 +14,7 @@ Elegir, marcar varias, completar código, encontrar la línea con el bug, ordena
 ## Extras
 ES/EN, música chiptune, efectos de sonido, progreso guardado en el navegador (y en la cuenta cuando se abre desde claude.ai).
 
-Hecho por coscosgram.
+Hecho por costapradillo.
 
 ---
 
@@ -33,4 +33,4 @@ Single choice, multi-select, fill-in code, spot the buggy line, order code piece
 ## Extras
 ES/EN, chiptune music, sound effects, progress saved in the browser (and in your account when opened from claude.ai).
 
-Made by **David Costa Pradillo** ([@coscosgram](https://github.com/coscosgram)) · [LinkedIn](https://www.linkedin.com/in/david-costa-pradillo-8a580965)
+Made by **David Costa Pradillo** ([@costapradillo](https://github.com/costapradillo)) · [LinkedIn](https://www.linkedin.com/in/david-costa-pradillo-8a580965)
